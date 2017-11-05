@@ -1,14 +1,14 @@
 **TUTORIAL REALIZZAZIONE DI UN FLACONE PER DETERSIVI**
 
-1. Inserire le immagini raster di riferimento per la realizzazione dell'oggetto attraverso la finestra "Slate material editor";
+1. Inserire le immagini raster di riferimento per la realizzazione dell'oggetto attraverso la finestra "Slate material editor", posizionarle lungo i piani del sistema di riferimento in maniera ortogonale con il piano xy al centro del worldspace;
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/1-img%20raster.png)
 
-2. Creare un cilindro di altezza e raggio adatti dalle "standard primitives" e posizionarlo al centro del worldspace (x e y uguali a 0);
+2. Creare un cilindro, di altezza e raggio adatti, dalle "standard primitives" e posizionarlo al centro del worldspace (x e y uguali a 0);
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/2-cilindro.png)
 
-3. Convertire il cilindro in "edit poly" e eliminare le faccia superiore e inferiore;
+3. Convertire il cilindro in "edit poly" e eliminare le faccia superiore e inferiore selezionando la voce "polygon" e premendo canc da tastiera;
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/3-edit%20poly.png)
 
@@ -16,7 +16,7 @@
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/4-swift%20loop.png)
 
-5. Attraverso il comando "scala" e sposta selezionare i vari "edges" per rendere il cilindro più stretto in alto e di forma schiacciata;
+5. Attraverso il comando "scala" e sposta selezionare i vari "edges" per rendere il cilindro più stretto in alto dove verrà poi realizzato il tappo, conferire poi una forma schiacciata simile a quella dell'oggetto reale;
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/5-scala%20forma%20simile.png)
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/6-scala.png)
@@ -25,7 +25,7 @@
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/7-simmetria.png)
 
-7. Inserire loop dove è necessario modificare la la conformazione dell'oggetto, attraverso i comandi scala con riferimento e sposta si potrà modellare l'oggetto conferendo le tipiche forme bombate e incurvate;
+7. Inserire loop dove è necessario, attraverso i comandi scala con riferimento e sposta si potrà modellare l'oggetto conferendo le tipiche forme bombate e incurvate;
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/8-comandi%20sposta%20per%20mod.png)
 
@@ -43,7 +43,7 @@
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/12-elimina%20facce.png)
 
-11. Selezionare l'oggetto simile a quello reale finito e duplicarlo attraverso il comando "symmetry" con la funziona "mirror" lungo l'asse delle x;
+11. Selezionare l'oggetto simile a quello reale finito e duplicarlo attraverso il comando "symmetry" con la funziona "mirror" lungo l'asse delle x, in seguito selezionare entrambi gli oggetti attraverso la voce "vertex" e premere il comando "attacch" per renderli un unico oggetto.;
 
 ![](https://github.com/DavideCatapano/labmod17_ex1/blob/master/img/tutorial/15-symmetry%20mirror.png)
 
